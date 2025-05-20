@@ -1,0 +1,3 @@
+- Arduino Uno
+- Raspberry Pi 4
+- Cable USB
