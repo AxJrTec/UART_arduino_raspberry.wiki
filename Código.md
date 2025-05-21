@@ -1,4 +1,4 @@
-## Arduino Uno
+# Arduino Uno
 
 Importamos la biblioteca principal de Arduino, que nos permite usar funciones como **Serial.begin()**. Asi mismo importamos **<util/delay.h>** para poder utilizar la función **_delay_ms()** que sirve para generar pausas durante la ejecución.
 ```c++
@@ -33,7 +33,7 @@ void loop() {
 }
 ```
 
-## Raspberry Pi 4
+# Raspberry Pi 4
 
 Se importa la librería **pyserial** la cual es necesaria para manejar la comunicación UART en Python. Así mismo, importamos **time** que nos permite usar pausas en python **time.sleep()** asegurando de esta forma que exista una sobrecarga en la lectura de los datos.
 ```python3
