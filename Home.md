@@ -1,19 +1,19 @@
-### Estudiantes: 
+## Estudiantes: 
 Axel Javier Rosas Rodríguez | A01738607
 
 Elián Cantalapiedra Sabugal | A01738462 
 
-### Profesor: 
+## Profesor: 
 Emmanuel Torres Rios 
 
-### Nombre de la Institución:  
+## Nombre de la Institución:  
 Instituto Tecnológico y de Estudios Superiores de Tecnológico de Monterrey 
 
-### Materia: 
+## Materia: 
 Diseño de sistemas en chip
 
-### Clave: 
+## Clave: 
 TE2003B.501 
 
-### Grupo: 
+## Grupo: 
 501
