@@ -1,9 +1,7 @@
 ### Arduino Uno
-```c++
-#include <Arduino.h>
-#include <util/delay.h>
+  ```c++
+  #include <Arduino.h>
+  #include <util/delay.h>
+asdasd
 
-aasdasd
 ### Raspberry Pi 4
-```python
-print("Hola, mundo")
