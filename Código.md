@@ -35,7 +35,7 @@ void loop() {
 
 # Raspberry Pi 4
 
-Se importa la librería **pyserial** la cual es necesaria para manejar la comunicación UART en Python. Así mismo, importamos **time** que nos permite usar pausas en python **time.sleep()** asegurando de esta forma que exista una sobrecarga en la lectura de los datos.
+Se importa la librería **pyserial** la cual es necesaria para manejar la comunicación UART en Python. Así mismo, importamos la librería **time** que nos permite usar pausas en python **time.sleep()** asegurando de esta forma que exista una sobrecarga en la lectura de los datos.
 ```python3
 import serial
 import time
