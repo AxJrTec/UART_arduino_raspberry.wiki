@@ -53,10 +53,12 @@ Este mensaje solo es para verificar que el puerto esta activo, para ello imprimi
 print(puerto_Serial.name)
 ```
 
-Creamos un bucle infinito que mantiene la ejecución del código
+Creamos un bucle infinito que mantiene la ejecución del código, dentro del bucle, definimos una variable "mensaje" donde se almacenara el mensaje enviado por el Arduino Uno. Para ello usamos la función **puerto_Serial.readline()** la cual lee un mensaje hasta encontrarse con un salto de línea **\n**. Una vez leído el mensaje usamos **.decode('utf-8')** que convierte los bytes recibidos en un texto legible. Por último con **.rstrip()** eliminamos los espacios en blanco y caracteres de nueva línea innecesarios.
 ```python3
 while True:
     mensaje = puerto_Serial.readline().decode('utf-8').rstrip()
     print(mensaje)
     time.sleep(1)
-```python3
+```
+
+Cuando se ha procesado el mensaje, lo imprimimos por terminal con **print(mensaje)** y mandamos a dormir por un segundo el programa **time.sleep(1)** en espera del siguiente mensaje.
