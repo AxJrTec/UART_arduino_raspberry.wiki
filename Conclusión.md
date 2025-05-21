@@ -1,0 +1,5 @@
+La comunicación serial entre el Arduino Uno y la Raspberry Pi 4 por el protocolo UART demuestra la posibilidad de compartir información entre distintos dispositivos embebidos. Esta comunicación es posible cuando ambos dispositivos tienen la misma velocidad de transmisión (baud rate) lo que evita perdidas en el mensaje y pueden ser interpretados de forma adecuada por el dispositivo receptor.
+
+Así mismo al definir pausas, aseguramos que la comunicación este en sintonía y se dé el tiempo necesario para que el otro dispositivo procese el mensaje. Por último, al enviar mensajes con un salto de línea, evitamos definir un tamaño predefinido para el dato asegurados que se detenga la recepción al detectar un salto de línea.
+
+Este proyecto aún puede ser mejorado, añadiendo más funciones como una validación al mensaje recibido, variar el tipo de dato enviado o que el Arduino Uno también funcione como receptor del dato procesado por parte de la Raspberry Pi 4.
